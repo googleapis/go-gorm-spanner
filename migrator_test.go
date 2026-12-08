@@ -1125,9 +1125,11 @@ func setupTestGormConnectionWithDialector(t *testing.T, s *testutil.MockedSpanne
 		t.Fatal(err)
 	}
 
+	sqlDB, _ := db.DB()
 	return db, s, func() {
-		// TODO: Close database?
-		_ = db
+		if sqlDB != nil {
+			_ = sqlDB.Close()
+		}
 		serverTeardown()
 	}
 }
@@ -1150,9 +1152,11 @@ func setupTestGormConnectionWithCustomConfig(t *testing.T, config spannerdriver.
 		t.Fatal(err)
 	}
 
+	sqlDB, _ := db.DB()
 	return db, server, func() {
-		// TODO: Close database?
-		_ = db
+		if sqlDB != nil {
+			_ = sqlDB.Close()
+		}
 		serverTeardown()
 	}
 }

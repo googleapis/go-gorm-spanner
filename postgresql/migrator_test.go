@@ -1371,8 +1371,11 @@ func setupTestGormConnectionWithDialector(t *testing.T, s *testutil.MockedSpanne
 		t.Fatal(err)
 	}
 
+	sqlDB, _ := db.DB()
 	return db, s, func() {
-		_ = db
+		if sqlDB != nil {
+			_ = sqlDB.Close()
+		}
 		serverTeardown()
 	}
 }
