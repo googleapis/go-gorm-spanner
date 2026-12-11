@@ -1398,13 +1398,7 @@ func setupMockedTestServerWithConfigAndClientOptions(t *testing.T, config spanne
 		t.Fatal(err)
 	}
 
-	dialectQuery := "select option_value from information_schema.database_options where option_name='database_dialect'"
-	if err := server.TestSpanner.PutStatementResult(dialectQuery, &testutil.StatementResult{
-		Type:      testutil.StatementResultResultSet,
-		ResultSet: testutil.CreateSelectDialectResultSet(databasepb.DatabaseDialect_POSTGRESQL),
-	}); err != nil {
-		t.Fatal(err)
-	}
+	server.SetupSelectDialectResult(databasepb.DatabaseDialect_POSTGRESQL)
 
 	query := "select count(1) from information_schema.database_options where schema_name='public' and option_name='default_sequence_kind'"
 	if err := server.TestSpanner.PutStatementResult(query, &testutil.StatementResult{
