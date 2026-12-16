@@ -6,14 +6,14 @@ toolchain go1.27.5
 
 require (
 	cloud.google.com/go v0.123.0
-	cloud.google.com/go/longrunning v1.5.0
+	cloud.google.com/go/longrunning v1.6.0
 	cloud.google.com/go/spanner v1.96.2
 	github.com/google/go-cmp v0.7.0
 	github.com/google/uuid v1.6.0
 	github.com/googleapis/gax-go/v2 v2.27.1
 	github.com/googleapis/go-sql-spanner v1.29.0
 	github.com/shopspring/decimal v1.6.0
-	google.golang.org/api v0.318.0
+	google.golang.org/api v0.319.0
 	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
 	gorm.io/driver/postgres v1.6.3
@@ -22,7 +22,7 @@ require (
 
 require (
 	cel.dev/expr v0.27.0 // indirect
-	cloud.google.com/go/auth v0.24.6 // indirect
+	cloud.google.com/go/auth v0.24.7 // indirect
 	cloud.google.com/go/auth/oauth2adapt v0.3.1 // indirect
 	cloud.google.com/go/compute/metadata v0.10.0 // indirect
 	cloud.google.com/go/iam v1.15.1 // indirect
