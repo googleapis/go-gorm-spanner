@@ -12,7 +12,7 @@ require (
 	github.com/docker/docker v28.5.2+incompatible
 	github.com/docker/go-connections v0.8.2
 	github.com/google/uuid v1.6.0
-	github.com/googleapis/go-gorm-spanner v1.10.3
+	github.com/googleapis/go-gorm-spanner v1.10.4
 	github.com/googleapis/go-sql-spanner v1.29.0
 	google.golang.org/api v0.319.0
 	google.golang.org/grpc v1.86.0
