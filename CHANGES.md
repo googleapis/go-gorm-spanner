@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.5](https://github.com/googleapis/go-gorm-spanner/compare/v1.10.4...v1.10.5) (2026-12-19)
+
+
+### Bug Fixes
+
+* Update module github.com/googleapis/go-gorm-spanner to v1.10.4 ([#289](https://github.com/googleapis/go-gorm-spanner/issues/289)) ([6cf0e95](https://github.com/googleapis/go-gorm-spanner/commit/6cf0e95e519673f128c92050c438f51bcd786644))
+
 ## [1.10.4](https://github.com/googleapis/go-gorm-spanner/compare/v1.10.3...v1.10.4) (2026-12-16)
 
 
